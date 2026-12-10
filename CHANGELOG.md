@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.3.1-zsq.1 - 2026-12-10
+
+A build of 0.3.1 with one fix, for the Nexus Lounge hub and its boards
+while the fix waits upstream (NuSkooler/enig-term#6). Not an upstream
+release.
+
 
 - In Chrome, typing works again after the link or connect dialog closes
   by its buttons. The focus came back to the terminal with no live caret:
